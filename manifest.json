@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "local.habit-tracker",
+  "name": "Habit Tracker",
+  "version": "0.1.0",
+  "author": "Codeus607",
+  "license": "MIT",
+  "description": "Daily habit squares in the bar that light up when done. History lives in a plain markdown file you own.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Habit Tracker",
+    "description": "One square per habit for today; click to check it off, right-click for the 30-day view.",
+    "category": "Productivity",
+    "aliases": [
+      "habits",
+      "habit",
+      "tracker",
+      "streak",
+      "routine"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}
