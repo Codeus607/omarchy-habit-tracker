@@ -9,7 +9,7 @@ The whole history lives in **a plain markdown file you own**. The plugin
 itself keeps no state, so removing it or breaking it never touches
 your history.
 
-![The habit squares in the bar, with the 30-day panel open](docs/screenshot.png)
+![The habit squares in the bar, with the 30-day panel open](preview.png)
 
 ## Install
 
@@ -18,6 +18,12 @@ omarchy plugin add https://github.com/Codeus607/omarchy-habit-tracker --enable
 ```
 
 Update later with `omarchy plugin update local.habit-tracker`.
+
+**Requirements:** Omarchy with the Quickshell-based shell. No other
+dependencies. [Obsidian](https://obsidian.md) is optional: the panel's file
+button uses it to open `Habits.md`, and the plugin works fine without it.
+
+**License:** MIT, see [LICENSE](LICENSE).
 
 ## Using it
 
