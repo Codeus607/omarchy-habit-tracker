@@ -9,6 +9,16 @@ The whole history lives in **a plain markdown file you own**. The plugin
 itself keeps no state, so removing it or breaking it never touches
 your history.
 
+![The habit squares in the bar, with the 30-day panel open](docs/screenshot.png)
+
+## Install
+
+```
+omarchy plugin add https://github.com/Codeus607/omarchy-habit-tracker --enable
+```
+
+Update later with `omarchy plugin update local.habit-tracker`.
+
 ## Using it
 
 **Bar** (display only)
@@ -81,9 +91,9 @@ To use a different file, set it on the widget's entry in
 { "id": "local.habit-tracker", "file": "~/Documents/somewhere/Habits.md" }
 ```
 
-## Install / update
+## Installing from a local copy
 
-This folder is the source. The installed copy is
+If you're editing the code yourself, the installed copy is
 `~/.config/omarchy/plugins/local.habit-tracker/` (symlinks aren't allowed,
 so it's a real copy):
 
